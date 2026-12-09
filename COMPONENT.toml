@@ -1,0 +1,17 @@
+[component]
+name = "SigmaOS-mk-build-deps"
+tier = 2
+stability = "implemented"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "mk-build-deps(1)-compatible build-dependency installer"
+upstream = []
+
+[contract]
+provides = ["component"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "12 unit tests + 8 integration tests; CLI verified"
+next_milestone = "apt-cache policy --check mode, --install recommended/essential handling"
