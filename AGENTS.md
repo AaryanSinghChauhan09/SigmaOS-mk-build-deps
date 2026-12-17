@@ -30,3 +30,7 @@ cargo fmt --check
   `aptitude install -y --without-recommends` via `--tool=`);
   `--install` executes, default prints the command, `--print` lists
   package names only.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-mk-build-deps-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
