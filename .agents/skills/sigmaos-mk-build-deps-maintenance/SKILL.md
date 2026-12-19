@@ -1,6 +1,6 @@
 ---
 name: sigmaos-mk-build-deps-maintenance
-description: Maintain SigmaOS-mk-build-deps (system): mk-build-deps(1)-compatible build-dependency installer
+description: "Maintain SigmaOS-mk-build-deps (system): mk-build-deps(1)-compatible build-dependency installer"
 ---
 
 # SigmaOS-mk-build-deps Maintenance & Parity Skill
