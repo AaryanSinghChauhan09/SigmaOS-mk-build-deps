@@ -1,4 +1,4 @@
-## Build & Test
+# AGENTS.md — SigmaOS-mk-build-deps
 
 ```sh
 cargo build
