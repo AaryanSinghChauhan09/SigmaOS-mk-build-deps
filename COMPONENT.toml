@@ -8,7 +8,7 @@ description = "mk-build-deps(1)-compatible build-dependency installer"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["mk-build-deps", "sigmaos-mk-build-deps"]
 depends_on = []
 
 [maturity]
