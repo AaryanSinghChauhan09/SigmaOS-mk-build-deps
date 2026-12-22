@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  component
+- Provides:  `mk-build-deps`, `sigmaos-mk-build-deps`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
