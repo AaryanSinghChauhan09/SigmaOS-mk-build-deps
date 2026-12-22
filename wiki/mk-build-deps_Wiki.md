@@ -6,7 +6,7 @@ mk-build-deps(1)-compatible build-dependency installer
 
 SigmaOS-mk-build-deps is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** implemented
 
-**Provides:** `component`
+**Provides:** `mk-build-deps`, `sigmaos-mk-build-deps`
 
 **Depends on:** (none)
 
