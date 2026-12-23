@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust — 3 source file(s), ~905 LOC + 1 shell script(s), ~8 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** docs: sync wiki provides from component contract (2026-12-22)
+- **Last commit:** chore(manifest): normalize invalid stability value to beta (2026-12-23)
 - **Working tree:** clean
 
 ## Connection status
