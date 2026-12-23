@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-mk-build-deps"
 tier = 2
-stability = "implemented"
+stability = "beta"
 language = "rust"
 license = "GPL-3.0-or-later"
 description = "mk-build-deps(1)-compatible build-dependency installer"
