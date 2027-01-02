@@ -1,6 +1,7 @@
 ## SigmaOS-mk-build-deps
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-mk-build-deps — Development Plan
 - [mk-build-deps_Wiki](mk-build-deps_Wiki.md) — SigmaOS-mk-build-deps Component Wiki
 
 ## Fleet
